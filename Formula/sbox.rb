@@ -1,9 +1,9 @@
 class Sbox < Formula
   desc "Sandbox environment manager using Lima"
   homepage "https://gitlab.3fs.work/igoraj/sbox"
-  url "https://gitlab.3fs.work/igora/sbox/-/archive/v0.1.0/sbox-v0.1.0.tar.gz"
-  version "0.1.0"
-  sha256 "1a901b828fc0639bd19d1a4ebe4ca870282df548ad8e7d7a7f99dc30771130d2"
+  url "https://gitlab.3fs.work/igora/sbox/-/archive/v0.2.0/sbox-v0.2.0.tar.gz"
+  version "0.2.0"
+  sha256 "6b6c479c7617a5dc3d15ea8d42f4c3aaa589a7786ae96ac422e038f95243d1c1"
 
   depends_on "lima"
 
